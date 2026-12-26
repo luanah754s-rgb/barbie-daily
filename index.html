@@ -9,7 +9,7 @@
     <link rel="manifest" href="./manifest.json">
     <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="./icons/icon.svg">
-    <link rel="stylesheet" href="./styles.css?v=20">
+    <link rel="stylesheet" href="./styles.css?v=21">
     <title>Barbie Daily — seu dia com delicadeza</title>
   </head>
   <body class="theme-classic">
@@ -24,6 +24,7 @@
       <nav class="bottom-nav" aria-label="Navegação principal">
         <button data-page="inicio"><span aria-hidden="true">⌂</span><span>Início</span></button>
         <button data-page="tarefas"><span aria-hidden="true">☑</span><span>Tarefas</span></button>
+        <button type="button" class="center-plus" data-action="new-task" aria-label="Nova tarefa">＋</button>
         <button data-page="calendario"><span aria-hidden="true">▦</span><span>Calendário</span></button>
         <button data-page="progresso"><span aria-hidden="true">↗</span><span>Progresso</span></button>
         <button data-page="notas"><span aria-hidden="true">✎</span><span>Notas</span></button>
@@ -31,6 +32,6 @@
       <main id="app" tabindex="-1" aria-live="polite"></main>
     </div>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
-    <script src="./app.js?v=20" defer></script>
+    <script src="./app.js?v=21" defer></script>
   </body>
 </html>
