@@ -93,3 +93,39 @@ main#app{padding:12px 12px 18px}
 
 .back-button{display:inline-flex;align-items:center;gap:6px;margin:0 0 9px;padding:8px 15px;border:2px solid rgba(201,154,63,.65);border-radius:99px;background:linear-gradient(135deg,#fff,#ffe3f0 60%,#f3e4ff);color:var(--pink-dark);font-weight:850;box-shadow:0 6px 14px rgba(185,46,115,.16);cursor:pointer}
 .back-button:active{transform:scale(.97)}
+
+.settings-options{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.theme-choice{text-align:left;min-height:76px}
+.theme-choice strong{display:block;font-size:1rem;margin-bottom:3px}
+.theme-choice span{display:block;font-size:.8rem;line-height:1.3;color:var(--muted)}
+.theme-garden{--pink:#d94f7d;--pink-dark:#9c2f55;--lilac:#b9d6a5;--gold:#b58a3c;--line:#efc4cf}
+body.theme-garden{background:radial-gradient(circle at 10% 8%,rgba(255,182,203,.8) 0 34px,transparent 35px),radial-gradient(circle at 90% 30%,rgba(185,214,165,.65) 0 52px,transparent 53px),linear-gradient(165deg,#fff5f7,#ffe0ea 45%,#eef7e6)}
+.theme-garden .card{border-radius:26px 10px 26px 10px;background:linear-gradient(155deg,#fff,#fff0f4 60%,#f2f8ec)}
+.theme-garden .card:before{content:'❀';color:#d94f7d}
+.theme-garden .hero-card{background:linear-gradient(140deg,#ff9eb8,#d94f7d 55%,#8fbf7a)}
+.theme-paris{--pink:#c2436f;--pink-dark:#57263a;--lilac:#d8c7d9;--gold:#b58a3c;--line:#e5ccd6}
+body.theme-paris{background:repeating-linear-gradient(90deg,#fff8fa 0 26px,#fdeef4 26px 28px),linear-gradient(#fff8fa,#f7e3ec)}
+.theme-paris .card{border-radius:6px;border-color:rgba(87,38,58,.35);background:linear-gradient(155deg,#fff,#fff6f9)}
+.theme-paris .card:before{content:'♜';color:var(--gold)}
+.theme-paris .hero-card{background:linear-gradient(140deg,#57263a,#a83a63 60%,#d9b36a)}
+.theme-malibu{--pink:#f05d7a;--pink-dark:#b23a5b;--lilac:#f2b8c6;--gold:#e0a458;--line:#f6cdbd}
+body.theme-malibu{background:radial-gradient(circle at 50% -8%,rgba(255,205,120,.9) 0 90px,transparent 91px),linear-gradient(180deg,#ffe3c2,#ffc2d1 45%,#d9c2f0)}
+.theme-malibu .card{border-radius:24px;background:linear-gradient(155deg,#fffaf2,#ffe9ec 60%,#f3e4ff)}
+.theme-malibu .card:before{content:'☀';color:#e0a458}
+.theme-malibu .hero-card{background:linear-gradient(140deg,#ffb36b,#f05d7a 55%,#9b6dd6)}
+.theme-rain{--pink:#7d8fb3;--pink-dark:#46587a;--lilac:#b9c7dd;--gold:#a8b6c9;--line:#ccd6e6;--ink:#33415c;--muted:#6b7a94}
+body.theme-rain{background:radial-gradient(ellipse at 18% 4%,rgba(255,255,255,.95) 0 70px,transparent 71px),radial-gradient(ellipse at 85% 12%,rgba(220,230,245,.9) 0 80px,transparent 81px),linear-gradient(180deg,#dfe8f4,#c9d6ea 55%,#e8eef7)}
+.theme-rain .card{border-radius:22px;background:linear-gradient(155deg,#ffffff,#eef3fa 65%,#e2ebf7);border-color:#b9c7dd}
+.theme-rain .card:before{content:'☁';color:#7d8fb3}
+.theme-rain .hero-card{background:linear-gradient(140deg,#8fa5c4,#5f769c 60%,#93a8c9)}
+.theme-pearl{--pink:#c98bb0;--pink-dark:#8a5578;--lilac:#ddd6f2;--gold:#b9b3c9;--line:#e7dff0}
+body.theme-pearl{background:radial-gradient(circle at 15% 10%,rgba(255,255,255,1) 0 8px,transparent 9px),radial-gradient(circle at 85% 22%,rgba(221,214,242,.9) 0 60px,transparent 61px),linear-gradient(160deg,#ffffff,#f6f0fb 55%,#ffeef7)}
+.theme-pearl .card{border-radius:28px;background:linear-gradient(145deg,#ffffff,#fbf7ff 55%,#fff0f7);border-color:#ddd6f2}
+.theme-pearl .card:before{content:'○';color:#b9b3c9}
+.theme-pearl .hero-card{background:linear-gradient(140deg,#e7c9dd,#c98bb0 55%,#a99ad6)}
+.theme-wine{--pink:#b23a5b;--pink-dark:#6e1f38;--lilac:#c9a0b4;--gold:#d9b36a;--line:#e3c2cd;--ink:#4a1f2e}
+body.theme-wine{background:radial-gradient(circle at 88% 6%,rgba(217,179,106,.5) 0 5px,transparent 6px),linear-gradient(165deg,#fff3f5,#f7dce4 50%,#ecd7e2)}
+.theme-wine .card{border-radius:12px;background:linear-gradient(155deg,#fffafd,#fbeef2 60%,#f6e3ea);border-color:rgba(110,31,56,.35)}
+.theme-wine .card:before{content:'◆';color:var(--gold)}
+.theme-wine .hero-card{background:linear-gradient(140deg,#8e2a4a,#5f1830 60%,#a87c3a)}
+@media (max-width:380px){.settings-options{grid-template-columns:1fr 1fr}}
