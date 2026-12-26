@@ -187,3 +187,25 @@ body{background:radial-gradient(circle at 88% 4%,rgba(143,191,122,.35) 0 42px,tr
 .categories-details>summary::-webkit-details-marker{display:none}
 .filter-row input{grid-column:1/-1}
 .defer-form[hidden],.form-panel[hidden]{display:none!important}
+
+/* Formatos de interface */
+body.theme-square{background:#fff6f9}
+body.theme-square .card,body.theme-square .task-row,body.theme-square .hero-card,body.theme-square .page-title-card,body.theme-square .bottom-nav,body.theme-square button,body.theme-square input,body.theme-square select,body.theme-square textarea{border-radius:3px!important}
+body.theme-square .card,body.theme-square .task-row{border:3px solid #57263a;box-shadow:6px 6px 0 #f0bcd4;background:#fff}
+body.theme-square .bottom-nav{border:3px solid #57263a;background:#fff}
+body.theme-round{background:radial-gradient(circle at 88% 6%,#ffd9ea 0 70px,transparent 71px),linear-gradient(#fff5f9,#f3e4ff)}
+body.theme-round .card,body.theme-round .task-row,body.theme-round .hero-card,body.theme-round .page-title-card{border-radius:38px!important}
+body.theme-round button,body.theme-round .bottom-nav{border-radius:99px!important}
+body.theme-pastel{background:linear-gradient(160deg,#fdf2f5,#f3eefb 55%,#eaf4f0)}
+body.theme-pastel .card,body.theme-pastel .task-row{background:rgba(255,255,255,.78);border-color:#e7dff0;box-shadow:0 10px 26px rgba(180,150,200,.14)}
+body.theme-neon{background:radial-gradient(circle at 85% 6%,rgba(0,229,255,.32),transparent 130px),radial-gradient(circle at 8% 28%,rgba(255,45,149,.34),transparent 140px),linear-gradient(#12081f,#1d0b33);color:#fff}
+body.theme-neon .card,body.theme-neon .task-row,body.theme-neon .metric,body.theme-neon .stat{background:rgba(29,11,51,.88);border:2px solid #00e5ff;color:#fff;box-shadow:0 0 18px rgba(0,229,255,.45)}
+body.theme-neon h1,body.theme-neon h2,body.theme-neon h3{color:#ff8fc2;text-shadow:0 0 12px #ff2d95}
+body.theme-neon p,body.theme-neon small,body.theme-neon .muted{color:#d9f6ff}
+body.theme-neon .bottom-nav{background:rgba(18,8,31,.94);border:2px solid #ff2d95;box-shadow:0 0 16px rgba(255,45,149,.55)}
+body.theme-neon .bottom-nav button{color:#ffb2d3}
+body.theme-paper{background:repeating-linear-gradient(#fffdf5,#fffdf5 27px,#f3d9e4 28px)}
+body.theme-paper .card,body.theme-paper .task-row{background:transparent;border:0;box-shadow:none}
+body.theme-paper .task-row{border-bottom:2px dashed #efc4cf;border-radius:0}
+body.theme-glass{background:linear-gradient(150deg,#ffd9ea,#c9d6ea 55%,#d9f2e8)}
+body.theme-glass .card,body.theme-glass .task-row,body.theme-glass .metric,body.theme-glass .stat{background:rgba(255,255,255,.48);border:1.5px solid rgba(255,255,255,.92);backdrop-filter:blur(8px)}
