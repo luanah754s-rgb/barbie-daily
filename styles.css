@@ -186,3 +186,4 @@ body{background:radial-gradient(circle at 88% 4%,rgba(143,191,122,.35) 0 42px,tr
 .categories-details>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(150deg,#fff,#fff0f4 60%,#eef7e6);border:2px dashed #efc4cf;border-radius:22px 9px;padding:13px 15px;font-family:Georgia,serif;font-size:1.15rem;color:#9c2f55}
 .categories-details>summary::-webkit-details-marker{display:none}
 .filter-row input{grid-column:1/-1}
+.defer-form[hidden],.form-panel[hidden]{display:none!important}
