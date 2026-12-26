@@ -129,3 +129,10 @@ body.theme-wine{background:radial-gradient(circle at 88% 6%,rgba(217,179,106,.5)
 .theme-wine .card:before{content:'◆';color:var(--gold)}
 .theme-wine .hero-card{background:linear-gradient(140deg,#8e2a4a,#5f1830 60%,#a87c3a)}
 @media (max-width:380px){.settings-options{grid-template-columns:1fr 1fr}}
+
+/* Menu superior curvadinho, inspirado no modelo da Senhorita */
+.app-shell{padding-bottom:18px}
+.bottom-nav{position:sticky;top:58px;left:auto;bottom:auto;transform:none;width:auto;margin:8px 10px 4px;padding:8px 7px 10px;border:2px solid rgba(242,211,138,.9);border-top:0;border-radius:8px 8px 36px 36px;background:linear-gradient(120deg,rgba(255,227,240,.98),rgba(243,228,255,.98) 60%,rgba(255,240,247,.98));box-shadow:0 14px 28px rgba(120,20,75,.20)}
+.bottom-nav button{border-radius:18px 18px 24px 24px;padding:6px 1px 7px;color:#7c4662}
+.bottom-nav button.active{background:linear-gradient(145deg,#ff8fc2,#ec4f9d 60%,#b76ad9);color:#fff;box-shadow:inset 0 -3px 0 #f2d38a,0 7px 15px rgba(185,46,115,.28)}
+main#app{padding-top:8px}
