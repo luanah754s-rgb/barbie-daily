@@ -209,3 +209,29 @@ body.theme-paper .card,body.theme-paper .task-row{background:transparent;border:
 body.theme-paper .task-row{border-bottom:2px dashed #efc4cf;border-radius:0}
 body.theme-glass{background:linear-gradient(150deg,#ffd9ea,#c9d6ea 55%,#d9f2e8)}
 body.theme-glass .card,body.theme-glass .task-row,body.theme-glass .metric,body.theme-glass .stat{background:rgba(255,255,255,.48);border:1.5px solid rgba(255,255,255,.92);backdrop-filter:blur(8px)}
+
+body.theme-galaxy{background:linear-gradient(#2b1055,#7597de);color:#fff}
+body.theme-galaxy .card,body.theme-galaxy .task-row,body.theme-galaxy .metric,body.theme-galaxy .stat{background:rgba(255,255,255,.16);border:1.5px solid rgba(255,255,255,.85);color:#fff}
+body.theme-galaxy h1,body.theme-galaxy h2,body.theme-galaxy h3{color:#fff}
+body.theme-galaxy p,body.theme-galaxy small,body.theme-galaxy .muted{color:#e6eaff}
+body.theme-galaxy .bottom-nav{background:rgba(20,8,45,.9);border-color:#fff}
+body.theme-galaxy .bottom-nav button{color:#ffd9ea}
+body.theme-ocean{background:linear-gradient(#e0f4ff,#fff)}
+body.theme-ocean .card,body.theme-ocean .task-row{border:2px solid #7fb8d9;border-radius:26px 8px;background:#fff}
+body.theme-forest{background:linear-gradient(#eef7e6,#fff)}
+body.theme-forest .card,body.theme-forest .task-row{border:2px dashed #8fbf7a;border-radius:8px 26px;background:#fff}
+body.theme-bakery{background:repeating-linear-gradient(45deg,#fff5f7,#fff5f7 14px,#ffe0ea 15px)}
+body.theme-bakery .card,body.theme-bakery .task-row{border-radius:30px!important;border:2px solid #f0bcd4;background:#fff}
+body.theme-cinema{background:#1a1a22;color:#fff}
+body.theme-cinema .card,body.theme-cinema .task-row,body.theme-cinema .metric,body.theme-cinema .stat{background:#262633;border:1.5px solid #d9b36a;border-radius:5px!important;color:#fff}
+body.theme-cinema h1,body.theme-cinema h2,body.theme-cinema h3{color:#ffd98a}
+body.theme-cinema p,body.theme-cinema small,body.theme-cinema .muted{color:#e8e2d4}
+body.theme-cinema .bottom-nav{background:#262633;border:1.5px solid #d9b36a;border-radius:10px}
+body.theme-cinema .bottom-nav button{color:#ffe9b8}
+body.theme-japan{background:linear-gradient(#fff5f7,#ffe9f0)}
+body.theme-japan .card,body.theme-japan .task-row{border-left:7px solid #c0392b;border-radius:5px;background:#fff}
+body.theme-winter{background:linear-gradient(#eef4fb,#fff)}
+body.theme-winter .card,body.theme-winter .task-row{border:2px solid #c9d6ea;background:#fff}
+body.theme-retro{background:linear-gradient(135deg,#ffe8d6,#ffd1dc)}
+body.theme-retro .card,body.theme-retro .task-row{border:3px solid #57263a;border-radius:5px!important;box-shadow:5px 5px 0 #ff8fb5;background:#fff}
+body.theme-retro .bottom-nav{border:3px solid #57263a;border-radius:6px;background:#fff}
