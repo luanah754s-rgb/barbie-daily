@@ -170,3 +170,19 @@ body{background:radial-gradient(circle at 88% 4%,rgba(143,191,122,.35) 0 42px,tr
 .bottom-nav{background:linear-gradient(120deg,rgba(255,227,240,.98),rgba(238,247,230,.98) 55%,rgba(223,232,244,.98))}
 .bottom-nav button.active{background:linear-gradient(145deg,#ff8fb5,#d94f7d 55%,#5f769c)}
 .theme-choice{border-radius:18px 8px 18px 8px}
+
+/* K · Caminho de Flores na tela Tarefas */
+.card{overflow:visible}
+.task-row{position:relative;margin:10px 0 10px 24px;padding:12px;border:2px solid #efc4cf;border-radius:22px 9px 22px 9px;background:linear-gradient(150deg,#fff,#fff5f8 60%,#eef7e6)}
+.task-row:before{content:'❀';position:absolute;left:-37px;top:12px;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#ff8fb5,#d94f7d);color:#fff;font-size:.85rem;box-shadow:0 0 0 3px #fff,0 5px 12px rgba(185,46,115,.25)}
+.task-row:after{content:'';position:absolute;left:-25px;top:42px;bottom:-14px;border-left:4px dotted #8fbf7a}
+.task-row .category-dot{display:none}
+.task-actions{align-items:flex-start}
+.mini-button.edit-main{background:#ffe3f0;border-color:#f0bcd4;font-weight:850;padding:8px 14px}
+.more-actions summary{list-style:none;cursor:pointer;background:#eef3fa;border:1.5px solid #c9d6ea;border-radius:99px;padding:8px 12px;font-weight:800;color:#46587a}
+.more-actions summary::-webkit-details-marker{display:none}
+.more-actions-box{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;justify-content:flex-end}
+.categories-details{margin:16px 0}
+.categories-details>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(150deg,#fff,#fff0f4 60%,#eef7e6);border:2px dashed #efc4cf;border-radius:22px 9px;padding:13px 15px;font-family:Georgia,serif;font-size:1.15rem;color:#9c2f55}
+.categories-details>summary::-webkit-details-marker{display:none}
+.filter-row input{grid-column:1/-1}
