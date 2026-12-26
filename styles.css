@@ -355,3 +355,17 @@ body.theme-bswan .hero-card,body.theme-bswan .page-title-card{background-image:l
 .bottom-nav button{font-size:.64rem}
 .bottom-nav .center-plus{position:relative;z-index:2;justify-self:center;width:56px;height:56px;margin-top:-30px;border:4px solid #fff;border-radius:50%;background:linear-gradient(145deg,#ff8fc2,#ec007a 60%,#b76ad9);color:#fff;font-size:1.7rem;font-weight:800;line-height:1;box-shadow:0 12px 24px rgba(236,0,122,.40);cursor:pointer;transition:transform .25s ease}
 .bottom-nav .center-plus:active{transform:scale(.92) rotate(90deg)}
+
+/* Animação ao trocar de menu */
+.bottom-nav{grid-template-columns:repeat(5,1fr)}
+.bottom-nav:before{width:calc((100% - 14px)/5)}
+#app.page-from-right{animation:pageFromRight .45s cubic-bezier(.25,.8,.3,1)}
+#app.page-from-left{animation:pageFromLeft .45s cubic-bezier(.25,.8,.3,1)}
+@keyframes pageFromRight{from{opacity:0;transform:translateX(46px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes pageFromLeft{from{opacity:0;transform:translateX(-46px) scale(.985)}to{opacity:1;transform:none}}
+#app.page-from-right .card,#app.page-from-left .card{animation:cardRise .5s ease both}
+#app.page-from-right .card:nth-of-type(2),#app.page-from-left .card:nth-of-type(2){animation-delay:.05s}
+#app.page-from-right .card:nth-of-type(3),#app.page-from-left .card:nth-of-type(3){animation-delay:.1s}
+@keyframes cardRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.bottom-nav button.active span:first-child{animation:iconPop .4s ease}
+@keyframes iconPop{0%{transform:scale(.7)}60%{transform:scale(1.3)}100%{transform:scale(1)}}
