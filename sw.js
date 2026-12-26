@@ -1,4 +1,4 @@
-const CACHE_NAME = "barbie-daily-v14";
+const CACHE_NAME = "barbie-daily-v15";
 const APP_FILES = ["./", "./index.html", "./styles.css", "./app.js", "./manifest.json", "./icons/icon.svg"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)));

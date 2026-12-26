@@ -262,3 +262,21 @@ body.theme-japan .hero-card,body.theme-japan .page-title-card{background:linear-
 body.theme-winter .app-header{background:#eef4fb}
 body.theme-retro .app-header{background:#fff;border-bottom:3px solid #57263a}
 body.theme-retro .hero-card,body.theme-retro .page-title-card{border-radius:5px;box-shadow:6px 6px 0 #57263a}
+
+body.theme-dreamhouse{background:linear-gradient(#fff1f5,#ffe0ea)}
+body.theme-dreamhouse .card,body.theme-dreamhouse .task-row{border:2px solid #f0bcd4;border-radius:20px 20px 5px 5px;background:#fff}
+body.theme-dreamhouse .app-header{background:#fff;border-bottom:3px solid #ec4f9d}
+body.theme-cafe{background:repeating-linear-gradient(90deg,#fff8ec,#fff8ec 18px,#f3e3c2 19px)}
+body.theme-cafe .card,body.theme-cafe .task-row{border:2px solid #b58a3c;border-radius:5px;background:#fff}
+body.theme-palace{background:linear-gradient(#fff7e8,#f6e3c5)}
+body.theme-palace .card,body.theme-palace .task-row{border:4px double #c9a24a;background:#fffdf5}
+body.theme-autumn{background:linear-gradient(#fff3e0,#ffe3c2)}
+body.theme-autumn .card,body.theme-autumn .task-row{border:2px dashed #e08a3c;border-radius:24px 7px;background:#fffaf2}
+body.theme-beach{background:linear-gradient(#e8fbff,#fff8e6)}
+body.theme-beach .card,body.theme-beach .task-row{border:2px solid #7fd1d9;border-radius:28px;background:#fff}
+body.theme-cozyrain{background:linear-gradient(#eef3fa,#dfe8f4)}
+body.theme-cozyrain .card,body.theme-cozyrain .task-row{background:rgba(255,255,255,.82);border:2px solid #b9c7dd;border-radius:26px}
+body.theme-diary{background:repeating-linear-gradient(#fdf6ec,#fdf6ec 26px,#e8d9c2 27px)}
+body.theme-diary .card,body.theme-diary .task-row{background:transparent;border:0;box-shadow:none;border-bottom:2px dashed #b58a5a;border-radius:0}
+body.theme-egypt{background:linear-gradient(#fff8e6,#f6e3c5)}
+body.theme-egypt .card,body.theme-egypt .task-row{border:3px solid #c9a24a;border-radius:4px;background:#fffdf5}
