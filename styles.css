@@ -369,3 +369,27 @@ body.theme-bswan .hero-card,body.theme-bswan .page-title-card{background-image:l
 @keyframes cardRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .bottom-nav button.active span:first-child{animation:iconPop .4s ease}
 @keyframes iconPop{0%{transform:scale(.7)}60%{transform:scale(1.3)}100%{transform:scale(1)}}
+
+/* Animações perceptíveis */
+body:before{content:'♡ ✦ ♡ ✧ ♡';position:fixed;z-index:0;top:-40px;left:0;right:0;text-align:center;font-size:26px;letter-spacing:46px;color:rgba(236,79,157,.35);pointer-events:none;animation:heartsFall 9s linear infinite}
+@keyframes heartsFall{0%{transform:translateY(0) rotate(-2deg);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translateY(108vh) rotate(3deg);opacity:0}}
+.hero-card,.page-title-card{background-size:220% 220%!important;animation:heroFlow 6s ease infinite}
+@keyframes heroFlow{0%,100%{background-position:0% 40%}50%{background-position:100% 60%}}
+.bottom-nav button.active span:first-child{animation:iconDance 1.1s ease-in-out infinite}
+@keyframes iconDance{0%,100%{transform:translateY(0) scale(1.15)}50%{transform:translateY(-5px) scale(1.3) rotate(-6deg)}}
+.progress-track span{position:relative;overflow:hidden;background:linear-gradient(90deg,#ff8fc2,#ec007a,#b76ad9,#ff8fc2);background-size:200% 100%;animation:barFlow 2s linear infinite}
+@keyframes barFlow{to{background-position:200% 0}}
+.button{animation:buttonGlow 2.4s ease-in-out infinite}
+@keyframes buttonGlow{0%,100%{box-shadow:0 4px 14px rgba(236,0,122,.25)}50%{box-shadow:0 8px 26px rgba(236,0,122,.55);transform:translateY(-1px)}}
+.task-check.done{animation:checkPop .5s ease}
+@keyframes checkPop{0%{transform:scale(.6) rotate(-12deg)}60%{transform:scale(1.35) rotate(8deg)}100%{transform:scale(1)}}
+.card{transition:transform .25s ease,box-shadow .25s ease}
+.card:active{transform:scale(.985)}
+.metric strong{animation:numberPulse 2.2s ease-in-out infinite;display:inline-block}
+@keyframes numberPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+.brand-mark{animation:heartBeat 1.6s ease-in-out infinite}
+@keyframes heartBeat{0%,100%{transform:scale(1)}25%{transform:scale(1.18)}45%{transform:scale(1.05)}}
+#app.page-from-right{animation:pageFromRight .6s cubic-bezier(.2,.9,.25,1.15)}
+#app.page-from-left{animation:pageFromLeft .6s cubic-bezier(.2,.9,.25,1.15)}
+@keyframes pageFromRight{from{opacity:0;transform:translateX(90px) rotate(1.2deg) scale(.97)}to{opacity:1;transform:none}}
+@keyframes pageFromLeft{from{opacity:0;transform:translateX(-90px) rotate(-1.2deg) scale(.97)}to{opacity:1;transform:none}}
