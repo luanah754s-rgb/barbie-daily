@@ -90,3 +90,6 @@ main#app{padding:12px 12px 18px}
 .theme-night .task-row,.theme-night .metric,.theme-night .stat-card{background:linear-gradient(155deg,#463356,#382845)}
 .theme-night .field input,.theme-night .field select,.theme-night .field textarea,.theme-night .filter-row select,.theme-night .filter-row input{background:#2f2340;color:#fff5fb}
 @media (max-width:380px){.summary-grid{grid-template-columns:repeat(3,1fr)}.form-grid{grid-template-columns:1fr}.filter-row{grid-template-columns:1fr}.bottom-nav button{font-size:.66rem}}
+
+.back-button{display:inline-flex;align-items:center;gap:6px;margin:0 0 9px;padding:8px 15px;border:2px solid rgba(201,154,63,.65);border-radius:99px;background:linear-gradient(135deg,#fff,#ffe3f0 60%,#f3e4ff);color:var(--pink-dark);font-weight:850;box-shadow:0 6px 14px rgba(185,46,115,.16);cursor:pointer}
+.back-button:active{transform:scale(.97)}
