@@ -142,3 +142,31 @@ main#app{padding-top:8px}
 .bottom-nav{position:fixed;left:50%;transform:translateX(-50%);top:auto;bottom:calc(7px + env(safe-area-inset-bottom));width:min(548px,calc(100% - 14px));margin:0;padding:10px 7px 8px;border:2px solid rgba(242,211,138,.9);border-bottom:0;border-radius:36px 36px 10px 10px;background:linear-gradient(120deg,rgba(255,227,240,.98),rgba(243,228,255,.98) 60%,rgba(255,240,247,.98));box-shadow:0 -12px 28px rgba(120,20,75,.20),0 14px 28px rgba(120,20,75,.18)}
 .bottom-nav button{border-radius:24px 24px 16px 16px}
 main#app{padding-top:12px}
+
+/* Jardim na Chuva (B + C), escolhido pela Senhorita na prévia */
+body{background:radial-gradient(circle at 88% 4%,rgba(143,191,122,.35) 0 42px,transparent 43px),radial-gradient(circle at 4% 18%,rgba(143,165,196,.30) 0 54px,transparent 55px),linear-gradient(170deg,#fff5f7,#ffe0ea 36%,#eef7e6 70%,#dfe8f4)}
+.page-heading{position:relative;overflow:hidden;margin:4px 0 13px;padding:16px 16px 15px;border:2px solid rgba(242,211,138,.9);border-radius:28px 12px 28px 12px;background:linear-gradient(140deg,#ff9eb8,#d94f7d 46%,#8fbf7a 78%,#5f769c);color:#fff;box-shadow:0 14px 28px rgba(120,20,75,.22)}
+.page-heading:after{content:'❀ ☁ ♡';position:absolute;right:14px;top:10px;font-size:1.05rem;opacity:.85}
+.page-heading .eyebrow{color:#ffe9a8}
+.page-heading h1{color:#fff;margin:2px 0}
+.page-heading .lead{color:#fff3f8;margin:3px 0 0}
+.page-heading .back-button{background:rgba(255,255,255,.92);margin-bottom:9px}
+.card{border-radius:24px 11px 24px 11px;background:linear-gradient(155deg,#ffffff,#fff0f4 55%,#eef7e6 82%,#eef3fa);border-color:rgba(217,194,122,.75)}
+.card:before{content:'❀';color:#d94f7d}
+.hero-card{background:linear-gradient(140deg,#ff9eb8,#d94f7d 46%,#8fbf7a 78%,#5f769c)!important}
+.metric{border-radius:20px 9px 20px 9px;background:linear-gradient(155deg,#fff,#ffeef5 55%,#eef3fa);border:1.5px solid rgba(217,194,122,.8)}
+.metric strong{color:#9c2f55}
+.progress-track span{background:linear-gradient(90deg,#ff9eb8,#8fbf7a,#e9c46a,#5f769c)}
+.section-head h2{color:#9c2f55}
+.task-row{border-radius:17px 8px 17px 8px;background:linear-gradient(150deg,#fff,#fff5f8 60%,#eef3fa);border:1.5px solid #efc4cf}
+.task-check{border-color:#d94f7d;color:#fff}
+.task-check.done{background:linear-gradient(145deg,#d94f7d,#5f769c)}
+.button{background:linear-gradient(135deg,#ff8fb5,#d94f7d 55%,#5f769c);border:2px solid #f2d38a}
+.calendar-day{border-radius:15px 7px 15px 7px;background:linear-gradient(160deg,#fff,#ffeef5 60%,#eef3fa)}
+.calendar-day.selected{background:linear-gradient(145deg,#d94f7d,#5f769c)}
+.calendar-day.today{border-color:#8fbf7a;box-shadow:inset 0 0 0 1.5px #cfe3bd}
+.bar-column{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:104px}
+.bar-column span{display:block;width:72%;min-height:5px;border-radius:9px 9px 4px 4px;background:linear-gradient(180deg,#ff9eb8,#d94f7d 45%,#8fbf7a 75%,#5f769c)}
+.bottom-nav{background:linear-gradient(120deg,rgba(255,227,240,.98),rgba(238,247,230,.98) 55%,rgba(223,232,244,.98))}
+.bottom-nav button.active{background:linear-gradient(145deg,#ff8fb5,#d94f7d 55%,#5f769c)}
+.theme-choice{border-radius:18px 8px 18px 8px}
