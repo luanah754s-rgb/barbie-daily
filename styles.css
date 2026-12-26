@@ -235,3 +235,30 @@ body.theme-winter .card,body.theme-winter .task-row{border:2px solid #c9d6ea;bac
 body.theme-retro{background:linear-gradient(135deg,#ffe8d6,#ffd1dc)}
 body.theme-retro .card,body.theme-retro .task-row{border:3px solid #57263a;border-radius:5px!important;box-shadow:5px 5px 0 #ff8fb5;background:#fff}
 body.theme-retro .bottom-nav{border:3px solid #57263a;border-radius:6px;background:#fff}
+
+/* Forçar cores claras e diferenças grandes por tema */
+html{color-scheme:only light}
+*{forced-color-adjust:none}
+body.theme-square .app-header,body.theme-square .bottom-nav{background:#fff;border-bottom:3px solid #57263a}
+body.theme-square .hero-card,body.theme-square .page-title-card{background:linear-gradient(135deg,#57263a,#a83a63);border-radius:3px}
+body.theme-round .app-header{background:#fff0f6;border-radius:0 0 34px 34px}
+body.theme-round .hero-card,body.theme-round .page-title-card{border-radius:42px;background:linear-gradient(135deg,#ff8fb5,#d9c2f2)}
+body.theme-pastel .app-header{background:rgba(255,255,255,.85)}
+body.theme-pastel .hero-card,body.theme-pastel .page-title-card{background:linear-gradient(135deg,#f6c9da,#d9c2f2 55%,#bfe3d2)}
+body.theme-neon .app-header{background:#12081f;border-bottom:2px solid #00e5ff}
+body.theme-neon .hero-card,body.theme-neon .page-title-card{background:linear-gradient(135deg,#ff2d95,#7b2dff);box-shadow:0 0 22px rgba(255,45,149,.65)}
+body.theme-paper .app-header{background:#fff8ec}
+body.theme-paper .hero-card,body.theme-paper .page-title-card{background:transparent;color:#5b3a4a;border:0;box-shadow:none}
+body.theme-glass .app-header{background:rgba(255,255,255,.55);backdrop-filter:blur(8px)}
+body.theme-galaxy .app-header{background:rgba(20,8,45,.92)}
+body.theme-ocean .app-header{background:#dff2ff}
+body.theme-ocean .hero-card,body.theme-ocean .page-title-card{background:linear-gradient(135deg,#2e7fb8,#7fb8d9)}
+body.theme-forest .app-header{background:#e4f2d8}
+body.theme-forest .hero-card,body.theme-forest .page-title-card{background:linear-gradient(135deg,#3f7a3a,#8fbf7a)}
+body.theme-bakery .app-header{background:#fff0f4}
+body.theme-cinema .app-header{background:#1a1a22;border-bottom:2px solid #d9b36a}
+body.theme-japan .app-header{background:#fff;border-bottom:4px solid #c0392b}
+body.theme-japan .hero-card,body.theme-japan .page-title-card{background:linear-gradient(135deg,#f2a7c3,#c0392b)}
+body.theme-winter .app-header{background:#eef4fb}
+body.theme-retro .app-header{background:#fff;border-bottom:3px solid #57263a}
+body.theme-retro .hero-card,body.theme-retro .page-title-card{border-radius:5px;box-shadow:6px 6px 0 #57263a}
